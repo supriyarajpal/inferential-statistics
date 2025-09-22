@@ -1,0 +1,5 @@
+Test,Statistic,p-value
+1-Sample t-test (BMI ~ 25),5.554565620902931,8.843448911195246e-08
+2-Sample t-test (BMI by Diabetes),-1.2909899923318067,0.19904087435998807
+ANOVA (Blood Pressure by Age Group),1.221133702962496,0.2971637296224342
+Chi-Square test (Smoking vs Heart Disease),0.4431557063136008,0.5056032498303663
